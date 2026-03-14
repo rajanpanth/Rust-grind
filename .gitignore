@@ -1,0 +1,11 @@
+# Ignore everything by default
+*
+
+# Keep folder structure visible to Git
+!*/
+
+# Track only Rust source files
+!*.rs
+
+# Keep this file tracked
+!.gitignore
